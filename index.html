@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculatrice</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&family=Roboto:wght@100;300;400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="calculator">
+      <div class="grid">
+        <div class="screen">
+          <span class="prevInput_and_results"></span>
+          <span class="userInputs">0</span>
+        </div>
+        <button type="button" data-value="C" data-type="clear">C</button>
+        <button type="button" data-value="CE" data-type="clear">CE</button>
+        <button type="button" data-value="+" data-type="operation">+</button>
+        <button type="button" data-value="7" data-type="number">7</button>
+        <button type="button" data-value="8" data-type="number">8</button>
+        <button type="button" data-value="9" data-type="number">9</button>
+        <button type="button" data-value="-" data-type="operation">-</button>
+        <button type="button" data-value="4" data-type="number">4</button>
+        <button type="button" data-value="5" data-type="number">5</button>
+        <button type="button" data-value="6" data-type="number">6</button>
+        <button type="button" data-value="x" data-type="operation">X</button>
+        <button type="button" data-value="1" data-type="number">1</button>
+        <button type="button" data-value="2" data-type="number">2</button>
+        <button type="button" data-value="3" data-type="number">3</button>
+        <button type="button" data-value="/" data-type="operation">/</button>
+        <button type="button" data-value="0" data-type="number">0</button>
+        <button type="button" data-value="." data-type="number">.</button>
+        <button type="button" data-value="=" data-type="getResults">=</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
